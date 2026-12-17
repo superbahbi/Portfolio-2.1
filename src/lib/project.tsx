@@ -34,7 +34,7 @@ const projects: Project[] = [
     ],
     description:
       "Mugai blends advanced AI with the wisdom of mindfulness to create personalized meditation experiences tailored to your needs. Whether you seek stress relief, improved focus, or better sleep, Mugai is your trusted companion on the journey to a calmer, more centered you.",
-    website_link: "https://www.mindfulwithmugai.com/",
+    website_link: "https://mugai.zenzoewich.com/",
     website_label: "Website",
   },
   {
